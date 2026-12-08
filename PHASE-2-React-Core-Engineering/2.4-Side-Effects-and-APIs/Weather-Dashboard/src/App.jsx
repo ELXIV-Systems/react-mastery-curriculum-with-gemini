@@ -1,6 +1,6 @@
 import './App.css'
 import {useState, useEffect} from 'react';
-const APIKeyName = "feb4a8834eabc6736fb50829506502ad";
+const APIKeyName = import.meta.env.VITE_WEATHER_API_KEY;
 const url = `http://ip-api.com/json/?fields=status,country,city,lat,lon,timezone`;
 
 function App() {
